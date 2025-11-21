@@ -1,0 +1,4 @@
+
+interface Drink {
+    void serve();
+}
